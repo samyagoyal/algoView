@@ -1,0 +1,6 @@
+FROM python:3.11-slim
+
+WORKDIR /usr/src/app
+
+# The runner will mount the user's code as main.py
+CMD ["python3", "main.py"]

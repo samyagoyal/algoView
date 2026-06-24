@@ -1,0 +1,6 @@
+@echo off
+echo Building Docker image for C++ Runner...
+docker build -t algo-runner-cpp -f Dockerfile.cpp .
+echo Building Docker image for Python Runner...
+docker build -t algo-runner-python -f Dockerfile.python .
+echo Done!
